@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nuestra Historia</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Cormorant+Garamond:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #5b0f0f, #1a0000);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Cormorant Garamond', serif;
+            overflow: hidden;
+        }
+
+        /* LOGIN */
+        .login {
+            background: #fdf6e3;
+            padding: 60px;
+            width: 500px;
+            max-width: 90%;
+            border-radius: 12px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+            text-align: center;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        .login h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 38px;
+            color: #8b0000;
+        }
+
+        .login p {
+            font-size: 20px;
+            margin: 25px 0;
+        }
+
+        input {
+            padding: 12px;
+            width: 80%;
+            border: 1px solid #8b0000;
+            border-radius: 6px;
+            font-size: 18px;
+            text-align: center;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #8b0000;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #a00000;
+        }
+
+        .error {
+            color: #8b0000;
+            margin-top: 15px;
+            font-style: italic;
+        }
+
+        /* CORAZÓN ANIMADO */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: white;
+            z-index: 10;
+        }
+
+        .corazon-grande {
+            font-size: 120px;
+            animation: latidoGrande 1.2s infinite;
+        }
+
+        @keyframes latidoGrande {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.3);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login" id="loginBox">
+        <h2>Acceso a Nuestro Recuerdo 💌</h2>
+        <p>
+            Acertijo:<br><br>
+            En un lugar frente al mar,<br>
+            elegante, testigo de nuestro primer beso,<br>
+            donde comenzó a cambiar mi universo…<br><br>
+            ¿Dónde fue?
+        </p>
+        <input type="text" id="respuesta" placeholder="Escribe la respuesta...">
+        <br>
+        <button onclick="verificar()">Entrar</button>
+        <div class="error" id="mensaje"></div>
+    </div>
+
+    <!-- Pantalla con corazón -->
+    <div class="overlay" id="overlay">
+        <div class="corazon-grande">❤️</div>
+    </div>
+
+    <script>
+        function verificar() {
+            var respuesta = document.getElementById("respuesta").value.toLowerCase().trim();
+
+            if (respuesta.includes("jaragua")) {
+                document.getElementById("loginBox").style.display = "none";
+                document.getElementById("overlay").style.display = "flex";
+
+                // Espera 4 segundos y luego abre carta.html
+                setTimeout(function () {
+                    window.location.href = "carta.html";
+                }, 4000);
+
+            } else {
+                document.getElementById("mensaje").innerText = "Mmmm… piensa bien, amor 😏 ese lugar marcó nuestra historia.";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>En aficie contigo</title>
+
+    <!-- Fuentes -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Cormorant+Garamond:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #5b0f0f, #1a0000);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            animation: fadeInBody 2s ease-in-out;
+        }
+
+        @keyframes fadeInBody {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .carta {
+            background: #fdf6e3;
+            width: 750px;
+            max-width: 92%;
+            padding: 70px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+            border-radius: 12px;
+            position: relative;
+            animation: aparecer 2s ease-in-out;
+        }
+
+        @keyframes aparecer {
+            from {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .carta:before {
+            content: "";
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            right: 15px;
+            bottom: 15px;
+            border: 2px solid rgba(139, 0, 0, 0.3);
+            border-radius: 10px;
+            pointer-events: none;
+        }
+
+        h1 {
+            text-align: center;
+            font-family: 'Dancing Script', cursive;
+            font-size: 46px;
+            margin-bottom: 50px;
+            color: #8b0000;
+        }
+
+        .contenido {
+            font-family: 'Dancing Script', cursive;
+            font-size: 27px;
+            line-height: 1.9;
+            color: #3a1f1f;
+        }
+
+        .firma {
+            margin-top: 50px;
+            text-align: right;
+            font-family: 'Dancing Script', cursive;
+            font-size: 30px;
+            color: #8b0000;
+        }
+
+        .corazon {
+            position: absolute;
+            bottom: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 30px;
+            color: #8b0000;
+            opacity: 0.8;
+            animation: latido 1.5s infinite;
+        }
+
+        @keyframes latido {
+            0% {
+                transform: translateX(-50%) scale(1);
+            }
+
+            50% {
+                transform: translateX(-50%) scale(1.2);
+            }
+
+            100% {
+                transform: translateX(-50%) scale(1);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="carta">
+        <h1>Feliz Día de San Valentín</h1>
+
+        <div class="contenido">
+            Hola, ¿cómo tú tá, mi amor?<br><br>
+
+            Espero que tú estés bien, mi vida.<br>
+            Si preguntas por mí, yo ando aquí, firme,
+            extrañándote pila a casi 150 kilómetros de ti… pero con el corazón pegaito al tuyo.<br><br>
+
+            Tú no sabes las ganas que yo tengo de agarrarte en un abrazo de eso’ que te sacan el aire,
+            de comerte a besos lento… y cuando tú estés buscando respirar,
+            volver a besarte otra vez.<br><br>
+
+            Tranquila, que no te voy a dejar morir,
+            yo lo que quiero es que tú sientas ese mismo aficie bonito
+            que tú me haces sentir a mí cada vez que pienso en ti.<br><br>
+
+            Feliz Día de San Valentín, mi amor.<br>
+            Aunque no esté presente en cuerpo, tú sabe’ que yo siempre ando contigo,
+            que te llevo en mi mente y en mi pecho 24/7.
+            No hay un día que yo no piense en ti.<br><br>
+
+            Te amo, mi pequeño gran amor…
+            mi chuiquita hermosa, mi todo. 💛
+        </div>
+
+        <div class="firma">
+            Andris R.💌⚓
+        </div>
+
+        <div class="corazon">♥</div>
+    </div>
+
+</body>
+
+</html>
